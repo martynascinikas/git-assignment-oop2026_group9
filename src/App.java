@@ -18,7 +18,7 @@ public class App {
         number2 = in.nextLine();
 
         //Asking for operator
-        System.out.println("Operation: (+, -)");
+        System.out.println("Operation: (+, -, *)");
         operation = in.nextLine();
 
         //Converting String into double
@@ -30,6 +30,8 @@ public class App {
             System.out.println("Addition result: " + calculator.addition(num1, num2));
         } else if(operation.equals("-")){
             System.out.println("Subtraction result: " + calculator.subtraction(num1, num2));
+        } else if(operation.multiplication("*")){
+            System.out.println("Multiplication result: " + calculator.multiplication(num1, num2));
         }
     }
 }
@@ -41,5 +43,7 @@ class Calculator{
     
     double subtraction(double num1, double num2){
         return num1 - num2;
+    }
+    
     }
 }
